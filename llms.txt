@@ -1,23 +1,23 @@
 # CoHost Management
 
-> CoHost Management LLC runs co-living homes and short-term rentals in Florida for owners. Owners keep their own platform accounts and payouts, with no escrow.
+> CoHost Management LLC runs co-living homes and short-term rentals across the United States for owners. Owners keep their own platform accounts and payouts, with no escrow.
 
 ## Services and prices
 
-- [Co-living management](https://cohostmgmt.net/co-living-property-management-florida/): leasing by the room, lead response, maintenance coordination, and owner reporting. The monthly fee is quoted once the size and location of the home are known.
+- [Co-living management](https://cohostmgmt.net/co-living-property-management/): leasing by the room, lead response, maintenance coordination, and owner reporting. The monthly fee is quoted once the size and location of the home are known.
 - [Tenant Placement](https://cohostmgmt.net/tenant-placement/): $395 per room, or $345 per room for two or more rooms in the same house. One flat fee, paid once before marketing starts. If no applicant who meets the owner's criteria is sent within 60 days of the listing going live, the full placement fee is refunded. The owner approves the applicant, uses their own lease, and receives rent directly.
 - [Airbnb Host Penalty Defense](https://cohostmgmt.net/airbnb-host-penalty-defense/): $349 per case, or $99 per month for up to 2 new cases a month. CoHost drafts the answer to an Airbnb payout deduction, forced cancellation, ground rules finding, AirCover denial, or account warning. The host reviews it before anything is filed. No result is promised.
 - Smart lock deployment: $199 per house, plus hardware and the vendor quote at cost. Owners who install their own locks pay a $0 deployment fee.
 - [Pricing](https://cohostmgmt.net/pricing/): every price above, what each leaves out, and fees other managers publish.
 - [All services](https://cohostmgmt.net/offerings/)
 
-## Room rents in Florida
+## Room rents by city
 
-- [Room rent calculator](https://cohostmgmt.net/room-rent-calculator/): asking rents by city. Across 220 Florida room listings on Private Bedroom Rentals, checked December 27, 2026, the median asking rent was $800 a month for a furnished room with utilities included. Asking rents ran from $600 to $1,550.
+- [Room rent calculator](https://cohostmgmt.net/room-rent-calculator/): asking rents by city. Across 250 room listings in 5 states on Private Bedroom Rentals, checked December 27, 2026, the median asking rent was $800 a month for a furnished room with utilities included. Asking rents ran from $600 to $1,550.
 
 ## Guides
 
-- [Rent your house by the room](https://cohostmgmt.net/guides/rent-your-house-by-the-room-florida/): The steps to rent a Florida house by the room: check zoning, set each rent, fit locks, advertise, sign one agreement per room, and run the house.
+- [Rent your house by the room](https://cohostmgmt.net/guides/rent-your-house-by-the-room/): The steps to rent a house by the room: check zoning, set each rent, fit locks, advertise, and sign one agreement per room, with Florida’s rules as the example.
 - [Advertise a room for rent](https://cohostmgmt.net/guides/how-to-advertise-a-room-for-rent/): Where to post a room for rent, what each site charges, what the ad should say, a sample ad, and the fair housing rules that apply to every ad.
 - [Florida room rental agreement](https://cohostmgmt.net/guides/florida-room-rental-agreement/): What to put in a Florida room rental agreement, which state rules apply whatever the paper says, and the notice periods, with links to each statute.
 - [Appeal an Airbnb host penalty](https://cohostmgmt.net/guides/appeal-airbnb-host-penalty/): How to answer an Airbnb payout deduction, cancellation fee, ground rules finding, or suspension: which policy applies, the dates, and what to send.

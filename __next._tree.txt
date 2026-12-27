@@ -3,4 +3,4 @@
 :HL["/_next/static/media/70e3db2de7f94926-s.p.0~0iy9faq3424.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/83afe278b6a6bb3c-s.p.0ppem4h4u4.as.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400&q=70&auto=format&fit=crop","image",{"imageSrcSet":"https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=640&q=70&auto=format&fit=crop 640w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1000&q=70&auto=format&fit=crop 1000w, https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1400&q=70&auto=format&fit=crop 1400w","imageSizes":"100vw","fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"LCUtzzE_i-OwZFt7yFq2P"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"nmVgXydbI9stfqxZ4xBcW"}
